@@ -109,9 +109,9 @@ The performance of different models was compared using evaluation metrics.
 # Project Structure
 
 ```bash
-├── data/
+├── datasets/
 ├── notebooks/
-├── models/
+├── .gitignore
 ├── README.md
 └── requirements.txt
 ```
